@@ -1,0 +1,21 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "rewrites": [
+    { "source": "/", "destination": "/login.html" },
+    { "source": "/online-exams", "destination": "https://softnote-daily-planner-reminder-system-production.up.railway.app/online-exams" },
+    { "source": "/online-exams/:path*", "destination": "https://softnote-daily-planner-reminder-system-production.up.railway.app/online-exams/:path*" },
+    { "source": "/reminders", "destination": "https://softnote-daily-planner-reminder-system-production.up.railway.app/reminders" },
+    { "source": "/reminders/:path*", "destination": "https://softnote-daily-planner-reminder-system-production.up.railway.app/reminders/:path*" },
+    { "source": "/me", "destination": "https://softnote-daily-planner-reminder-system-production.up.railway.app/me" },
+    { "source": "/admin/:path*", "destination": "https://softnote-daily-planner-reminder-system-production.up.railway.app/admin/:path*" },
+    { "source": "/password-reset/:path*", "destination": "https://softnote-daily-planner-reminder-system-production.up.railway.app/password-reset/:path*" },
+    { "source": "/login", "destination": "https://softnote-daily-planner-reminder-system-production.up.railway.app/login" },
+    { "source": "/register", "destination": "https://softnote-daily-planner-reminder-system-production.up.railway.app/register" },
+    { "source": "/exams", "destination": "https://softnote-daily-planner-reminder-system-production.up.railway.app/exams" },
+    { "source": "/exams/:path*", "destination": "https://softnote-daily-planner-reminder-system-production.up.railway.app/exams/:path*" },
+    { "source": "/plan", "destination": "https://softnote-daily-planner-reminder-system-production.up.railway.app/plan" },
+    { "source": "/progress", "destination": "https://softnote-daily-planner-reminder-system-production.up.railway.app/progress" },
+    { "source": "/history", "destination": "https://softnote-daily-planner-reminder-system-production.up.railway.app/history" },
+    { "source": "/sessions/:path*", "destination": "https://softnote-daily-planner-reminder-system-production.up.railway.app/sessions/:path*" }
+  ]
+}
